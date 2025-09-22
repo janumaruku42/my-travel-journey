@@ -1,0 +1,10 @@
+:root {
+  --font-text: "Inter", sans-serif;
+  --font-title: "Archivo", sans-serif;
+
+  --font-weight-black: 900;
+  --font-weight-bold: 700;
+  --font-weight-semiBold: 600;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+}
