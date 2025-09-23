@@ -1,16 +1,14 @@
 import './App.css'
 
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-
 import Navbar from './components/Navbar/Navbar'
 
 function App() {
   return (
     <>
       <Navbar />
-      <p>Main content goes here.</p>
+      <div className='App-container'>
+        Main content goes here.
+      </div>
     </>
   )
 }

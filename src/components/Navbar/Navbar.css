@@ -1,4 +1,4 @@
-@use "../../css/variables.css" as *;
+@use "../../css/" as *;
 
 .navbar {
   height: 4.5rem;
