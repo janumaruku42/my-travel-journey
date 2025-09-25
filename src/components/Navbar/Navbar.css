@@ -1,4 +1,4 @@
-@use "../../css/" as *;
+@import "../../css/variables.css";
 
 .navbar {
   height: 4.5rem;
@@ -18,7 +18,7 @@
 }
 
 .navbar-text {
-  font-family: "Inter", sans-serif;
+  font-family: var(--font-text);
   font-size: 1rem;
   font-weight: bold;
   color: white;

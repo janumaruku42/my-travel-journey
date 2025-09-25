@@ -1,0 +1,31 @@
+.Entry-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  align-items: center;
+}
+
+.Entry-image {
+  width: 130px;
+  height: 190px;
+  border-radius: 8px;
+  background-color: gray;
+  background-image: url(../../../public/images/mont_fuji.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.Entry-info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+}
+
+.Entry-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
