@@ -1,20 +1,32 @@
+@import "../../css/variables.css";
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
 .Entry-container {
   width: 100%;
   display: flex;
   flex-direction: row;
+  justify-content: flex-start;
   gap: 25px;
   align-items: center;
 }
 
 .Entry-image {
-  width: 130px;
-  height: 190px;
-  border-radius: 8px;
+  width: 125px;
+  height: 168px;
+  border-radius: 5px;
   background-color: gray;
-  background-image: url(../../../public/images/mont_fuji.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .Entry-info {
@@ -22,10 +34,28 @@
   flex-direction: column;
   width: 100%;
   justify-content: center;
+  font-family: var(--font-text);
 }
 
 .Entry-location {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 5px;
+  padding-bottom: 5px;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.Entry-location > p, .Entry-location > a {
+  color: black;
+}
+
+.place-name {
+  font-size: 30px;
+  font-weight: bolder;
+  padding-bottom: 15px;
+}
+
+.Entry-date {
+  padding-bottom: 3px;
 }
